@@ -1,5 +1,5 @@
 import streamlit as st
-import 77
+import json
 from datetime import date
 from parse import extract_text
 from gemini_response import generate_study_plan_json
